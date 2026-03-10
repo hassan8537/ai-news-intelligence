@@ -1,0 +1,59 @@
+2026-03-11 03:13:11,494 [INFO] Starting TechCrunch AI news scrape
+2026-03-11 03:13:12,591 [INFO] Found 37 article cards on listing page
+2026-03-11 03:13:21,213 [INFO] Saved 30 articles -> data\raw_news.json
+2026-03-11 03:13:21,214 [INFO] Step 1 complete: 30 articles scraped
+2026-03-11 03:13:21,234 [INFO] Loaded 30 raw articles
+2026-03-11 03:13:21,246 [INFO] Removed 0 duplicate/invalid entries
+2026-03-11 03:13:21,268 [INFO] Processing complete. 30 clean articles.
+2026-03-11 03:13:21,550 [INFO] Saved processed data to data\processed_news.xlsx
+2026-03-11 03:13:21,550 [INFO] Step 2 complete: 30 articles processed
+2026-03-11 03:13:22,009 [INFO] Groq client initialized successfully
+2026-03-11 03:13:28,461 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-11 03:13:28,494 [INFO] Groq API call successful (9858 chars returned)
+2026-03-11 03:13:28,495 [INFO] Batch analysis parsed successfully: 30 articles
+2026-03-11 03:13:28,497 [INFO] Article 1/30: sentiment=Positive
+2026-03-11 03:13:28,497 [INFO] Article 2/30: sentiment=Negative
+2026-03-11 03:13:28,498 [INFO] Article 3/30: sentiment=Positive
+2026-03-11 03:13:28,498 [INFO] Article 4/30: sentiment=Positive
+2026-03-11 03:13:28,499 [INFO] Article 5/30: sentiment=Positive
+2026-03-11 03:13:28,500 [INFO] Article 6/30: sentiment=Neutral
+2026-03-11 03:13:28,500 [INFO] Article 7/30: sentiment=Positive
+2026-03-11 03:13:28,501 [INFO] Article 8/30: sentiment=Positive
+2026-03-11 03:13:28,502 [INFO] Article 9/30: sentiment=Positive
+2026-03-11 03:13:28,502 [INFO] Article 10/30: sentiment=Positive
+2026-03-11 03:13:28,503 [INFO] Article 11/30: sentiment=Positive
+2026-03-11 03:13:28,503 [INFO] Article 12/30: sentiment=Positive
+2026-03-11 03:13:28,503 [INFO] Article 13/30: sentiment=Positive
+2026-03-11 03:13:28,504 [INFO] Article 14/30: sentiment=Positive
+2026-03-11 03:13:28,504 [INFO] Article 15/30: sentiment=Neutral
+2026-03-11 03:13:28,505 [INFO] Article 16/30: sentiment=Positive
+2026-03-11 03:13:28,506 [INFO] Article 17/30: sentiment=Positive
+2026-03-11 03:13:28,506 [INFO] Article 18/30: sentiment=Negative
+2026-03-11 03:13:28,506 [INFO] Article 19/30: sentiment=Positive
+2026-03-11 03:13:28,507 [INFO] Article 20/30: sentiment=Positive
+2026-03-11 03:13:28,507 [INFO] Article 21/30: sentiment=Negative
+2026-03-11 03:13:28,507 [INFO] Article 22/30: sentiment=Neutral
+2026-03-11 03:13:28,508 [INFO] Article 23/30: sentiment=Positive
+2026-03-11 03:13:28,508 [INFO] Article 24/30: sentiment=Neutral
+2026-03-11 03:13:28,508 [INFO] Article 25/30: sentiment=Negative
+2026-03-11 03:13:28,509 [INFO] Article 26/30: sentiment=Negative
+2026-03-11 03:13:28,509 [INFO] Article 27/30: sentiment=Neutral
+2026-03-11 03:13:28,509 [INFO] Article 28/30: sentiment=Positive
+2026-03-11 03:13:28,510 [INFO] Article 29/30: sentiment=Neutral
+2026-03-11 03:13:28,510 [INFO] Article 30/30: sentiment=Negative
+2026-03-11 03:13:28,510 [INFO] Enrichment complete. Sentiment breakdown: {'Positive': 18, 'Negative': 6, 'Neutral': 6}
+2026-03-11 03:13:28,511 [INFO] Step 3 complete: LLM enrichment successful
+2026-03-11 03:13:28,543 [INFO] Saved processed data to data\processed_news.xlsx
+2026-03-11 03:13:28,543 [INFO] Enriched dataset saved to Excel
+2026-03-11 03:13:28,853 [INFO] Saved sentiment distribution chart to reports\visuals\sentiment_distribution.png
+2026-03-11 03:13:29,130 [INFO] Saved keyword frequency chart to reports\visuals\keyword_frequency.png
+2026-03-11 03:13:29,374 [INFO] Saved publication timeline to reports\visuals\publication_timeline.png
+2026-03-11 03:13:30,586 [INFO] Step 4 complete: Visualizations generated
+2026-03-11 03:13:32,481 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-11 03:13:32,485 [INFO] Groq API call successful (3154 chars returned)
+2026-03-11 03:13:35,466 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-11 03:13:35,469 [INFO] Groq API call successful (2233 chars returned)
+2026-03-11 03:13:35,470 [INFO] Step 5 complete: Report content generated
+2026-03-11 03:13:35,535 [INFO] Report saved to reports\news_intelligence_report.html
+2026-03-11 03:13:35,536 [INFO] Step 6 complete: HTML report generated
+2026-03-11 03:13:35,537 [INFO] Pipeline complete in 24.0s — 30 articles processed
